@@ -47,7 +47,7 @@ The menu bar offers the option to import a new file, save a new file or exit the
 # Technical Implementation
 Tkinter is a very popular Python framework to create a user interface. I did not user Tkinter before but there were loads of helpful tutorials and examples out there which made the start very easy.
 
-I followed best coding practices (I wrote another [blog post](/blog/02_best_software_engineering_practices) on this here) which amongst other things meant to moduralise the code and create a separate class for each component. I created a controller class in which all other classes were instantiated. This made it possible for all other classes to interact with each other. This made the development process a lot easier. 
+I followed best coding practices which amongst other things meant to moduralise the code and create a separate class for each component. I created a controller class in which all other classes were instantiated. This made it possible for all other classes to interact with each other. This made the development process a lot easier. 
 
 Overall, I ended up with several components:
 - `Controller` class
