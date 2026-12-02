@@ -19,11 +19,11 @@ enableRobotsTXT = true
 
 [params.author]
   name = "Oliver Kaus"
-  thumbnail = "/images/author.png"
+  thumbnail = "/images/author.jpg"
   description = "Creator of this blog."
 
 [params.index]
-  picture = "/images/author.png"
+  picture = "/images/author.jpg"
   title = "Oliver Kaus"
   subtitle = "Research Data Scientist @ Meta"
   mdtext = '''
@@ -62,8 +62,3 @@ Currently trying to get this blog running, still don't know what the blog will b
     identifier = "blog"
     url = "/blog"
 
-[[menu.main]]
-    name = "About Me"
-    identifier = "aboutme"
-    weight = 600
-    url = "/static/aboutme"
