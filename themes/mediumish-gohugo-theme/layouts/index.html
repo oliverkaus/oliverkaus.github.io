@@ -19,7 +19,7 @@
             {{ end }}
 
             <div class="items-center">
-                <ul class="flex flex-row flex-wrap li-center text-center margin-top-listbox">
+                <ul class="flex flex-row flex-wrap li-center text-center margin-top-listbox" style="padding-left:0">
                 <!-- <ul> -->
                     <li class="flex flex-row items-center li-center last:mr-0 mr-2 mb-2">
                         <span class="inline-block bg-gray-200 rounded-sm px-2 py-1 text-xs font-normal font-light last:mr-0">
@@ -48,6 +48,13 @@
             <!-- {{ with .Site.Params.index.mdtext }}
             <h6 class="index-text">{{ . | markdownify }}</h6>
             {{ end }} -->
+
+            <div class="index-description font-light text-center" style="margin-bottom:1rem">
+                Hi there 👋 Besides my work at Meta, I build online businesses with KSO Ventures,
+                among them <b><a href='https://www.radhelden.de/'>Radhelden</a></b>, a comparison platform for used and refurbished bikes.
+                <br><br>
+                If there is anything you want to chat about, feel free to reach out any time! 📨
+            </div>
 
             {{- partial "_shared/social.html" . -}}
             {{ if isset .Site.Params.index "alertbar" }}
